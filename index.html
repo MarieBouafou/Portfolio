@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+
+    <nav class="navbar">
+
+        <!-- Logo / Nom -->
+        <a href="#accueil" class="logo">
+            Mon portfolio<span>.</span>
+        </a>
+
+        <!-- Menu de navigation -->
+        <ul class="nav-links">
+
+            <li>
+                <a href="#accueil" class="active">Accueil</a>
+            </li>
+
+            <li>
+                <a href="#competences">Compétences</a>
+            </li>
+
+            <li>
+                <a href="#projets">Projets</a>
+            </li>
+
+            <li>
+                <a href="#certifications">Certifications</a>
+            </li>
+
+            <li>
+                <a href="assets/cv.pdf" target="_blank">CV</a>
+            </li>
+
+            <li>
+                <a href="#contacts">Contacts</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<main>
+
+
+
+<section id="accueil" class="hero">
+
+    <div class="hero-content">
+
+        <h1>Marie Bouafou.</h1>
+
+        <h2>Étudiante en analyse et science de données</h2>
+
+        <p class="description stage">
+             A la recherche d'un stage PFE 
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#projets" class="btn">
+                Découvrir mes projets
+            </a>
+
+            <a href="assets/cv.pdf" class="btn btn-outline"
+               target="_blank">
+                Voir mon CV
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="assets/photo1.jpg"
+             alt="Portrait professionnel de Marie">
+
+    </div>
+
+</section>
+
+<!-- SECTION COMPETENCES -->
+
+<section id="competences" class="skills">
+
+    <div class="section-heading">
+        <p class="section-subtitle">MON SAVOIR-FAIRE</p>
+        <h2>Mes compétences</h2>
+        <p class="section-description">
+            Les outils et technologies que j'utilise pour
+            analyser les données et développer mes compétences.
+        </p>
+    </div>
+
+    <div class="skills-container">
+
+        <!-- Analyse de données -->
+        <div class="skill-card">
+            <div class="skill-icon">📊</div>
+            <h3>Analyse de données</h3>
+            <p>Exploration, nettoyage et manipulation des données.</p>
+
+            <div class="skill-tags">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>SQL</span>
+                <span>Excel</span>
+            </div>
+        </div>
+
+        <!-- Data Science -->
+        <div class="skill-card">
+            <div class="skill-icon">🤖</div>
+            <h3>Data Science & IA</h3>
+            <p>Analyse statistique et découverte du Machine Learning.</p>
+
+            <div class="skill-tags">
+                <span>Statistiques</span>
+                <span>Machine Learning</span>
+                <span>Scikit-learn</span>
+            </div>
+        </div>
+
+        <!-- Visualisation -->
+        <div class="skill-card">
+            <div class="skill-icon">📈</div>
+            <h3>Visualisation de données</h3>
+            <p>Création de tableaux de bord et visualisation des résultats.</p>
+
+            <div class="skill-tags">
+                <span>Power BI</span>
+                <span>DAX</span>
+                <span>Matplotlib</span>
+            </div>
+        </div>
+
+        <!-- Outils -->
+        <div class="skill-card">
+            <div class="skill-icon">💻</div>
+            <h3>Outils & environnement</h3>
+            <p>Environnement de développement et gestion de projets.</p>
+
+            <div class="skill-tags">
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>Jupyter Notebook</span>
+                <span>VS Code</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SECTION PROJETS -->
+
+<section id="projets" class="projects">
+
+    <div class="section-heading">
+        <p class="section-subtitle">MES RÉALISATIONS</p>
+        <h2>Projets personnels</h2>
+        <p class="section-description">
+            Quelques projets à travers lesquels je mets en
+            pratique mes compétences et explore de nouvelles
+            problématiques liées aux données.
+        </p>
+    </div>
+
+    <div class="projects-container">
+
+        <article class="project-card">
+
+            <div class="project-image">
+                <img src="assets/projet1.jpg"
+                     alt="Projet d'analyse de données">
+            </div>
+
+            <div class="project-content">
+                <h3>Analyse exploratoire de données</h3>
+
+                <p>
+                    Exploration, nettoyage et analyse
+                    d'un jeu de données afin d'en extraire
+                    des informations pertinentes.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Python</span>
+                    <span>Pandas</span>
+                    <span>Matplotlib</span>
+                </div>
+
+                <a href="https://github.com/TON-USERNAME"
+                   target="_blank" class="project-link">
+                    Voir sur GitHub →
+                </a>
+            </div>
+
+        </article>
+
+
+        <article class="project-card">
+
+            <div class="project-image">
+                <img src="assets/projet2.jpg"
+                     alt="Projet Power BI">
+            </div>
+
+            <div class="project-content">
+                <h3>Dashboard Power BI</h3>
+
+                <p>
+                    Conception d'un tableau de bord interactif
+                    pour analyser des indicateurs et faciliter
+                    la prise de décision.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Power BI</span>
+                    <span>DAX</span>
+                    <span>Excel</span>
+                </div>
+
+                <a href="https://github.com/TON-USERNAME"
+                   target="_blank" class="project-link">
+                    Voir sur GitHub →
+                </a>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- SECTION CERTIFICATIONS -->
+
+<section id="certifications" class="certifications">
+
+    <div class="section-heading">
+        <p class="section-subtitle">MON PARCOURS</p>
+        <h2>Certifications</h2>
+        <p class="section-description">
+            Les formations et certifications qui contribuent
+            au développement de mes compétences.
+        </p>
+    </div>
+
+    <div class="certifications-container">
+
+        <div class="certification-card">
+
+            <div class="certification-icon">
+                🏅
+            </div>
+
+            <div class="certification-info">
+                <h3>Nom de la certification</h3>
+                <p>Organisme de formation · Année</p>
+                <span>Courte description de la formation.</span>
+
+                <a href="assets/certificat1.pdf" target="_blank">
+                    Voir le certificat →
+                </a>
+            </div>
+
+        </div>
+
+
+        <div class="certification-card">
+
+            <div class="certification-icon">
+                🏅
+            </div>
+
+            <div class="certification-info">
+                <h3>Nom de la certification</h3>
+                <p>Organisme de formation · Année</p>
+                <span>Courte description de la formation.</span>
+
+                <a href="assets/certificat2.pdf" target="_blank">
+                    Voir le certificat →
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SECTION CV -->
+
+<section id="cv" class="cv-section">
+
+    <div class="cv-content">
+
+        <p class="section-subtitle">MON PARCOURS</p>
+
+        <h2>Mon curriculum vitae</h2>
+
+        <p>
+            Retrouvez mon parcours académique, mes expériences
+            professionnelles, mes compétences et mes réalisations
+            dans mon CV.
+        </p>
+
+        <div class="cv-buttons">
+
+            <a href="assets/cv.pdf"
+               target="_blank" class="btn">
+                <span>Consulter mon CV</span>
+            </a>
+
+            <a href="assets/cv.pdf"
+               download="CV-Marie-Bouafou.pdf"
+               class="btn btn-outline">
+                Télécharger mon CV
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="cv-icon">
+        <span>📄</span>
+    </div>
+
+</section>
+
+
+<!-- SECTION CONTACTS -->
+
+<section id="contacts" class="contact-section">
+
+    <div class="contact-content">
+
+        <p class="contact-subtitle">RESTONS EN CONTACT</p>
+
+        <h2>Travaillons ensemble !</h2>
+
+        <p>
+            Vous avez une opportunité de stage, un projet
+            ou souhaitez simplement échanger ?
+            N'hésitez pas à me contacter.
+        </p>
+
+        <a href="mailto:ton.email@example.com"
+           class="contact-button">
+            M'envoyer un email →
+        </a>
+
+        <div class="social-links">
+
+            <a href="https://www.linkedin.com/in/TON-PROFIL"
+               target="_blank">
+                LinkedIn
+            </a>
+
+            <a href="https://github.com/TON-USERNAME"
+               target="_blank">
+                GitHub
+            </a>
+
+            <a href="mailto:ton.email@example.com">
+                Email
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</main>
+
+<footer>
+    <p>© 2026 - Mon Portfolio</p>
+</footer>
+
+</body>
+</html>
