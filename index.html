@@ -1,446 +1,530 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 
+<!-- ============================================================
+     PORTFOLIO - MARIE BOUAFOU
+     Structure de la page :
+       1. En-tête (header + navigation)
+       2. Accueil (hero)
+       3. Compétences
+       4. Projets
+       5. Formation et certifications
+       6. CV et photos
+       7. Contacts
+       8. Pied de page (footer)
+============================================================ -->
+
 <head>
+
+    <!-- Paramètres de base -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon Portfolio</title>
+    <meta name="description" content="Portfolio de Marie Bouafou, étudiante ingénieure en Data &amp; IA, à la recherche d'un stage de fin d'études à partir d'avril 2027.">
+    <title>Marie Bouafou | Portfolio</title>
+
+    <!-- Polices Google : Inter (texte) et Sora (titres) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+
+    <!-- Feuille de style et script (defer : chargé après la page) -->
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
+
 </head>
 
 <body>
 
-    <header class="header"> 
-    <nav class="navbar">
 
-        <!-- Logo / Nom -->
-        <a href="#accueil" class="logo">
-            Marie Bouafou<span>.</span>
-        </a>
+    <!-- ============================================================
+         1. EN-TÊTE : logo + menu de navigation
+    ============================================================ -->
+    <header class="header">
 
-        <!-- Menu de navigation -->
-        <ul class="nav-links">
+        <nav class="navbar">
 
-            <li>
-                <a href="#accueil" class="active">Accueil</a>
-            </li>
+            <!-- Logo / Nom -->
+            <a href="#accueil" class="logo">
+                Marie Bouafou<span>.</span>
+            </a>
 
-            <li>
-                <a href="#competences">Compétences</a>
-            </li>
+            <!-- Menu de navigation -->
+            <ul class="nav-links">
+                <li><a href="#accueil" class="active">Accueil</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#contacts">Contacts</a></li>
+            </ul>
 
-            <li>
-                <a href="#projets">Projets</a>
-            </li>
+        </nav>
 
-            <li>
-                <a href="#certifications">Certifications</a>
-            </li>
-
-            <li>
-                <a href="assets/cv.pdf" target="_blank">CV</a>
-            </li>
-
-            <li>
-                <a href="#contacts">Contacts</a>
-            </li>
-
-        </ul>
-
-    </nav>
-
-</header>
-
-<main>
+    </header>
 
 
+    <main>
 
-<section id="accueil" class="hero-wrapper">
 
-    <canvas id="network" aria-hidden="true"></canvas>
-    <div class="hero">
+        <!-- ============================================================
+             2. ACCUEIL (hero) : titre, présentation, boutons, photo
+        ============================================================ -->
+        <section id="accueil" class="hero-wrapper">
 
-        <div class="hero-content">
+            <!-- Fond animé (réseau de points dessiné par script.js) -->
+            <canvas id="network" aria-hidden="true"></canvas>
 
-            <h1>De la donnée à la décision, de l'idée à la solution.</h1>
+            <div class="hero">
+
+                <!-- Colonne de gauche : textes et boutons -->
+                <div class="hero-content">
+
+                    <h1>De la donnée à la décision, de l'idée à la solution.</h1>
+
+                    <p class="description stage">
+                        Étudiante ingénieure en Data &amp; IA, je m'intéresse à l'analyse
+                        et à la science des données.
+                    </p>
+
+                    <p class="stage">
+                        À la recherche d'un stage de fin d'études de 6 mois à partir d'avril 2027.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <!-- Descend vers la section Projets -->
+                        <a href="#projets" class="btn">Découvrir mes projets</a>
+                        <!-- Ouvre le CV dans un nouvel onglet -->
+                        <a href="assets/CV_Stage%20PFE_Bouafou.pdf" class="btn btn-outline"
+                           target="_blank" rel="noopener noreferrer">Voir mon CV</a>
+                    </div>
+
+                </div>
+
+                <!-- Colonne de droite : photo -->
+                <div class="hero-image">
+                    <img src="assets/photo2.jpeg" alt="Portrait professionnel de Marie Bouafou">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================================
+             3. COMPÉTENCES : une carte par domaine
+             Modèle d'une carte : titre, catégorie, liste, étiquettes
+        ============================================================ -->
+        <section id="competences" class="skills">
+
+            <!-- Titre de la section -->
+            <div class="section-heading">
+                <p class="section-subtitle">MON SAVOIR-FAIRE</p>
+                <h2>Mes compétences</h2>
+                <p class="section-description">
+                    Les outils et technologies que j'utilise pour
+                    analyser les données et développer mes compétences.
+                </p>
+            </div>
+
+            <div class="skills-container">
+
+                <!-- Carte 1 : Analyse de données -->
+                <div class="skill-card">
+                    <h3>Analyse de données</h3>
+                    <p class="skill-category">Data Analysis</p>
+
+                    <ul>
+                        <li>Explorer , traiter et comprendre des jeux de données pour identifier des tendances et des relations.</li>
+                        <li>Réaliser des analyses statistiques et interpréter les résultats.</li>
+                        <li>Concevoir des tableaux de bord et des visualisations pour faciliter la prise de décision.</li>
+                        <li>Construire des indicateurs de performance (KPI) et suivre leur évolution.</li>
+                    </ul>
+
+                    <p class="skill-label">Langages et outils</p>
+                    <div class="skill-tags">
+                        <span>Python</span>
+                        <span>SQL</span>
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                        <span>Power BI</span>
+                        <span>Power Query</span>
+                        <span>DAX</span>
+                        <span>Matplotlib</span>
+                    </div>
+                </div>
+
+                <!-- Carte 2 : Data Science et IA -->
+                <div class="skill-card">
+                    <h3>Data Science et IA</h3>
+                    <p class="skill-category">Machine Learning</p>
+
+                    <ul>
+                        <li>Préparer et explorer les données pour l'entraînement de modèles.</li>
+                        <li>Mettre en œuvre des algorithmes de Machine Learning.</li>
+                        <li>Entraîner et évaluer des modèles à l'aide de métriques adaptées.</li>
+                        <li>Analyser les performances et les limites des modèles.</li>
+                    </ul>
+
+                    <p class="skill-label">Langages et outils</p>
+                    <div class="skill-tags">
+                        <span>Python</span>
+                        <span>Scikit-learn</span>
+                        <span>Jupyter</span>
+                        <span>NumPy</span>
+                        <span>Pandas</span>
+                    </div>
+                </div>
+
+                <!-- Carte 3 : Développement web -->
+                <div class="skill-card">
+                    <h3>Développement web</h3>
+                    <p class="skill-category">Développement</p>
+
+                    <ul>
+                        <li>Concevoir et développer des interfaces web.</li>
+                        <li>Structurer des pages avec HTML et CSS.</li>
+                        <li>Ajouter des interactions et des fonctionnalités avec JavaScript.</li>
+                        <li>Développer des applications connectées à des sources de données.</li>
+                        <li>Manipuler des API pour échanger des données entre applications.</li>
+                    </ul>
+
+                    <p class="skill-label">Langages et outils</p>
+                    <div class="skill-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Python</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+                    </div>
+                </div>
+
+                <!-- Carte 4 : Bases de données et systèmes -->
+                <div class="skill-card">
+                    <h3>Bases de données et systèmes</h3>
+                    <p class="skill-category">Informatique</p>
+
+                    <ul>
+                        <li>Concevoir et manipuler des bases de données relationnelles.</li>
+                        <li>Écrire des requêtes SQL pour extraire et analyser des données.</li>
+                        <li>Comprendre les relations entre tables et la structuration des données.</li>
+                        <li>Utiliser un environnement Linux et travailler en ligne de commande.</li>
+                        <li>Gérer les versions du code et collaborer avec Git.</li>
+                    </ul>
+
+                    <p class="skill-label">Langages et outils</p>
+                    <div class="skill-tags">
+                        <span>SQL</span>
+                        <span>PostgreSQL</span>
+                        <span>MySQL</span>
+                        <span>Linux</span>
+                        <span>Bash</span>
+                        <span>Git</span>
+                    </div>
+                </div>
+
+                <!-- Carte 5 : Données et systèmes intelligents -->
+                <div class="skill-card">
+                    <h3>Données et systèmes intelligents</h3>
+                    <p class="skill-category">Séries temporelles</p>
+
+                    <ul>
+                        <li>Exploiter des données temporelles issues de capteurs.</li>
+                        <li>Préparer et synchroniser des séries temporelles.</li>
+                        <li>Étudier la réponse d'un système à différentes sollicitations.</li>
+                        <li>Calculer des indicateurs pour évaluer le comportement d'un système.</li>
+                    </ul>
+
+                    <p class="skill-label">Langages et outils</p>
+                    <div class="skill-tags">
+                        <span>Python</span>
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                        <span>Matplotlib</span>
+                        <span>Jupyter Notebook</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================================
+             4. PROJETS
+             - 1 grande carte pour le projet de stage
+             - 2 cartes pour les projets personnels
+             Pour chaque projet personnel, remplace le lien GitHub du
+             profil par le lien exact du dépôt.
+        ============================================================ -->
+        <section id="projets" class="projects">
+
+            <!-- Titre de la section -->
+            <div class="section-heading">
+                <p class="section-subtitle">MES RÉALISATIONS</p>
+                <h2>Mes projets</h2>
+                <p class="section-description">
+                    Projets professionnels et personnels à travers lesquels
+                    je mets en pratique mes compétences en données.
+                </p>
+            </div>
+
+            <!-- ===== PROJET MIS EN AVANT : projet de stage ===== -->
+            <article class="project-featured">
+
+                <!-- En-tête : titre + badge -->
+                <div class="project-featured-header">
+                    <h3>Pilotage automatisé des KPI du marché télécom ivoirien</h3>
+                    <span class="project-badge">Projet de stage</span>
+                </div>
+
+                <p class="project-meta">Moov Africa CI · Abidjan · 01/10/2025 – 16/01/2026</p>
+
+                <p class="project-featured-desc">
+                    Conception d'un système automatisé de suivi des indicateurs de performance
+                    des opérateurs télécoms ivoiriens (données ARTCI), avec modèle de données
+                    et tableaux de bord Power BI.
+                </p>
+
+                <!-- Galerie : 2 captures issues du rapport -->
+                <div class="project-gallery">
+                    <figure>
+                        <img src="assets/Tableau de bord trimestriel.png" alt="Tableau de bord trimestriel du marché télécom sur Power BI">
+                    </figure>
             
-            <p class="description stage">
-             Étudiante ingénieure en DATA & IA, je m'intéresse à l'analyse et la 
-             la science des données.
-            </p>
-            <p class="stage">
-                À la recherche d'un stage de fin d'études 6 mois à partir d'avril 2027.
-            </p>
+                    <figure>
+                        <img src="assets/data model.png" alt="Modèle de données en constellation sous Power BI">
+                    </figure>
+                </div>
 
-           <div class="hero-buttons">
 
-             <a href="#projets" class="btn">Découvrir mes projets</a>
-             <a href="assets/cv.pdf" class="btn btn-outline" target="_blank">Voir mon CV</a>
-            
+                <!-- Étiquettes -->
+                <div class="skill-tags">
+                    <span>Power BI</span>
+                    <span>DAX</span>
+                    <span>Excel</span>
+                    <span>Modélisation de données</span>
+                    <span>Business Intelligence</span>
+                </div>
 
-           </div>
-       
+                <!-- Lien vers le rapport de stage (fichier dans assets/) -->
+                <a href="assets/Rapport_de_stage_SEI_P2027.pdf" target="_blank"
+                   rel="noopener noreferrer" class="btn">
+                    Voir mon rapport de stage
+                </a>
 
-    </div>
+            </article>
 
-    <div class="hero-image">
+            <!-- ===== PROJETS PERSONNELS ET SCOLAIRES ===== -->
+            <div class="cadre cadre-projets">
+                <h2>Projets personnels et scolaires</h2>
 
-        <img src="assets/photo1.jpg"
-             alt="Portrait professionnel de Marie">
-
-    </div>
-  </div>
-</section>
-
-<!-- SECTION COMPETENCES -->
-
-<section id="competences" class="skills">
-
-    <div class="section-heading">
-        <p class="section-subtitle">MON SAVOIR-FAIRE</p>
-        <h2>Mes compétences</h2>
-        <p class="section-description">
-            Les outils et technologies que j'utilise pour
-            analyser les données et développer mes compétences.
-        </p>
-    </div>
-
-    <div class="skills-container">
-
-        <!-- Analyse de données -->
-        <div class="skill-card">
-            <h3>Analyse de données</h3>
-            <p class="skill-category">Data Analysis</p>
-
-            <ul>
-                <li>Explorer et comprendre des jeux de données pour identifier des tendances et des relations.</li>
-                <li>Nettoyer, transformer et préparer des données pour leur exploitation.</li>
-                <li>Réaliser des analyses statistiques et interpréter les résultats.</li>
-                <li>Concevoir des tableaux de bord et des visualisations pour faciliter la prise de décision.</li>
-                <li>Construire des indicateurs de performance (KPI) et suivre leur évolution.</li>
-            </ul>
-
-            <p class="skill-label">Langages et outils</p>
-            <div class="skill-tags">
-                <span>Python</span>
-                <span>SQL</span>
-                <span>Pandas</span>
-                <span>NumPy</span>
-                <span>Power BI</span>
-                <span>Power Query</span>
-                <span>DAX</span>
-                <span>Matplotlib</span>
-            </div>
-        </div>
-
-        <!-- Data Science & IA-->
-        <div class="skill-card">
-          <h3>Data Science et IA</h3>
-            <p class="skill-category">Machine Learning</p>
-
-            <ul>
-                <li>Préparer les données pour l'entraînement de modèles.</li>
-                <li>Explorer et sélectionner des variables pertinentes.</li>
-                <li>Mettre en œuvre des algorithmes de Machine Learning.</li>
-                <li>Entraîner et évaluer des modèles à l'aide de métriques adaptées.</li>
-                <li>Analyser les performances et les limites des modèles.</li>
-            </ul>
-
-            <p class="skill-label">Langages et outils</p>
-            <div class="skill-tags">
-                <span>Python</span>
-                <span>Scikit-learn</span>
-                <span>Jupyter</span>
-                <span>NumPy</span>
-                <span>Pandas</span>
-            </div>
-        </div>    
-
-        <!-- Développement web -->
-   <div class="skill-card">
-            <h3>Développement web</h3>
-            <p class="skill-category">Développement</p>
-            <ul>
-                <li>Concevoir et développer des interfaces web.</li>
-                <li>Structurer des pages avec HTML et CSS.</li>
-                <li>Ajouter des interactions et des fonctionnalités avec JavaScript.</li>
-                <li>Développer des applications connectées à des sources de données.</li>
-                <li>Manipuler des API pour échanger des données entre applications.</li>
-            </ul>
-
-            <p class="skill-label">Langages et outils</p>
-            <div class="skill-tags">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-                <span>Python</span>
-                <span>Git</span>
-                <span>GitHub</span>
-            </div>
-        </div>
-
-          <!-- Bases de données & systèmes -->
-        <div class="skill-card">
-            <h3>Bases de données et systèmes</h3>
-            <p class="skill-category">Informatique</p>
-
-            <ul>
-                <li>Concevoir et manipuler des bases de données relationnelles.</li>
-                <li>Écrire des requêtes SQL pour extraire et analyser des données.</li>
-                <li>Comprendre les relations entre tables et la structuration des données.</li>
-                <li>Utiliser un environnement Linux et travailler en ligne de commande.</li>
-                <li>Gérer les versions du code et collaborer avec Git.</li>
-            </ul>
-
-            <p class="skill-label">Langages et outils</p>
-            <div class="skill-tags">
-                <span>SQL</span>
-                <span>PostgreSQL</span>
-                <span>MySQL</span>
-                <span>Linux</span>
-                <span>Bash</span>
-                <span>Git</span>
-            </div>
-        </div>
-
-        <!-- Données & systèmes intelligents -->
-        <div class="skill-card">
-            <h3> Données et systèmes intelligents</h3>
-            <p class="skill-category">Séries temporelles</p>
-
-            <ul>
-                <li>Exploiter des données temporelles issues de capteurs.</li>
-                <li>Préparer et synchroniser des séries temporelles.</li>
-                <li>Analyser l'évolution de paramètres physiologiques.</li>
-                <li>Étudier la réponse d'un système à différentes sollicitations.</li>
-                <li>Calculer des indicateurs pour évaluer le comportement d'un système.</li>
-            </ul>
-
-            <p class="skill-label">Langages et outils</p>
-            <div class="skill-tags">
-                <span>Python</span>
-                <span>Pandas</span>
-                <span>NumPy</span>
-                <span>Matplotlib</span>
-                <span>Jupyter Notebook</span>
-            </div>
-        </div>
-
-    </div>    
-</section>
-
-<!-- SECTION PROJETS -->
-
-<section id="projets" class="projects">
-
-    <div class="section-heading">
-        <p class="section-subtitle">MES RÉALISATIONS</p>
-        <h2>Projets personnels</h2>
-        <p class="section-description">
-            Quelques projets à travers lesquels je mets en
-            pratique mes compétences et explore de nouvelles
-            problématiques liées aux données.
-        </p>
-    </div>
-
-    <div class="projects-container">
-
-        <article class="project-card">
-
-            <div class="project-image">
-                <img src="assets/projet1.jpg"
-                     alt="Projet d'analyse de données">
-            </div>
-
-            <div class="project-content">
-                <h3>Analyse exploratoire de données</h3>
-
-                <p>
-                    Exploration, nettoyage et analyse
-                    d'un jeu de données afin d'en extraire
-                    des informations pertinentes.
+                <p >
+                    Retrouvez mes projets réalisés et ceux sur lesquels
+                    je travaille actuellement.
                 </p>
 
                 <div class="skill-tags">
                     <span>Python</span>
                     <span>Pandas</span>
                     <span>Matplotlib</span>
-                </div>
-
-                <a href="https://github.com/TON-USERNAME"
-                   target="_blank" class="project-link">
-                    Voir sur GitHub →
-                </a>
-            </div>
-
-        </article>
-
-
-        <article class="project-card">
-
-            <div class="project-image">
-                <img src="assets/projet2.jpg"
-                     alt="Projet Power BI">
-            </div>
-
-            <div class="project-content">
-                <h3>Dashboard Power BI</h3>
-
-                <p>
-                    Conception d'un tableau de bord interactif
-                    pour analyser des indicateurs et faciliter
-                    la prise de décision.
-                </p>
-
-                <div class="skill-tags">
                     <span>Power BI</span>
                     <span>DAX</span>
                     <span>Excel</span>
                 </div>
 
-                <a href="https://github.com/TON-USERNAME"
-                   target="_blank" class="project-link">
-                    Voir sur GitHub →
-                </a>
+                <a href="projet.html" class="btn">Voir mes projets</a>
             </div>
 
-        </article>
+        </section>
 
-    </div>
 
-</section>
+        <!-- ============================================================
+             5. FORMATION ET CERTIFICATIONS : deux cadres côte à côte
+        ============================================================ -->
+        <section id="certifications" class="certifications">
 
-<!-- SECTION CERTIFICATIONS -->
-
-<section id="certifications" class="certifications">
- <div class="section-heading">
-        <p class="section-subtitle">MON PARCOURS</p>
-        <h2>Formation et Certifications</h2>
-        <p class="section-description">
-            Les formations et certifications qui contribuent
-            au développement de mes compétences.
-        </p>
-    </div>
-
-    <div class="cadres-container">
-
-        <!-- Cadre 1 : formation -->
-        <div class="cadre">
-            <h3>🎓 Formation académique</h3>
-
-            <h4>Cycle ingénieur généraliste, mention Data &amp; IA</h4>
-            <p>EPF,dernière année</p>
-
-            <h4>Double diplôme, mention Numérique et Vivant</h4>
-            <p>Centrale Supélec</p>
-        </div>
-
-        <!-- Cadre 2 : certifications -->
-        <div class="cadre">
-            <h3>🏅 Certifications</h3>
-
-            <div class="skill-tags">
-                <span>Nom de la certification 1 (Organisme)</span>
-                <span>Nom de la certification 2 (Organisme)</span>
+            <!-- Titre de la section -->
+            <div class="section-heading">
+                <p class="section-subtitle">MON PARCOURS</p>
+                <h2>Formation et certifications</h2>
+                <p class="section-description">
+                    Les formations et certifications qui contribuent
+                    au développement de mes compétences.
+                </p>
             </div>
 
-            <a href="certificats.html" class="btn btn-certificats">📜 Voir mes certificats</a>
-        </div>
+            <div class="cadres-container">
 
-    </div>
+                <!-- Cadre 1 : formation académique (frise chronologique) -->
+                <div class="cadre">
+                    <h3>Formation académique</h3>
 
-</section>
+                    <div class="timeline">
 
-<!-- SECTION CV -->
+                        <div class="timeline-item">
+                            <span class="timeline-badge">Dernière année</span>
+                            <h4>Cycle ingénieur généraliste, mention Data &amp; IA</h4>
+                            <p>EPF</p>
+                        </div>
 
-<section id="cv" class="cv-section">
+                        <div class="timeline-item">
+                            <span class="timeline-badge">Double diplôme</span>
+                            <h4>Mention Numérique et Vivant</h4>
+                            <p>CentraleSupélec</p>
+                        </div>
 
-    <div class="cv-content">
+                    </div>
+                </div>
 
-        <p class="section-subtitle">MON PARCOURS</p>
+                <!-- Cadre 2 : certifications -->
+                <div class="cadre">
+                    <h3>Certifications</h3>
 
-        <h2>Mon curriculum vitae</h2>
+                    <div class="skill-tags">
+                        <span>TOEIC</span>
+                        <span>Power BI</span>
+                        <span>Machine Learning</span>
+                    </div>
 
-        <p>
-            Retrouvez mon parcours académique, mes expériences
-            professionnelles, mes compétences et mes réalisations
-            dans mon CV.
-        </p>
+                    <!-- Vers la page des certifications (fichier certificats.html à créer à la racine) -->
+                    <a href="certification.html" class="btn btn-certificats">Voir mes certificats</a>
+                </div>
 
-        <div class="cv-buttons">
+            </div>
 
-            <a href="assets/cv.pdf"
-               target="_blank" class="btn">
-                <span>Consulter mon CV</span>
-            </a>
-
-            <a href="assets/cv.pdf"
-               download="CV-Marie-Bouafou.pdf"
-               class="btn btn-outline">
-                Télécharger mon CV
-            </a>
-
-        </div>
-
-    </div>
-
-    <div class="cv-icon">
-        <span>📄</span>
-    </div>
-
-</section>
+        </section>
 
 
-<!-- SECTION CONTACTS -->
+        <!-- ============================================================
+             6. CV ET PHOTOS : texte + boutons à gauche,
+                petit carrousel de photos à droite
+        ============================================================ -->
+        <section id="cv" class="cv-section">
 
-<section id="contacts" class="contact-section">
+            <!-- Colonne de gauche : texte et boutons -->
+            <div class="cv-content">
 
-    <div class="contact-content">
+                <p class="section-subtitle">MON PARCOURS</p>
 
-        <p class="contact-subtitle">RESTONS EN CONTACT</p>
+                <h2>Mon curriculum vitae</h2>
 
-        <h2>Travaillons ensemble !</h2>
+                <p>
+                    Retrouvez mon parcours académique, mes expériences
+                    professionnelles, mes compétences et mes réalisations
+                    
+                </p>
 
-        <p>
-            Vous avez une opportunité de stage, un projet
-            ou souhaitez simplement échanger ?
-            N'hésitez pas à me contacter.
-        </p>
+                <div class="cv-buttons">
 
-        <div class="contact-buttons">
+                    <!-- Consulter : ouvre le PDF dans un nouvel onglet -->
+                    <a href="assets/CV_Stage%20PFE_Bouafou.pdf" target="_blank"
+                       rel="noopener noreferrer" class="btn">
+                        <span>Consulter mon CV</span>
+                    </a>
 
-            <a href="mailto:bouafoumarie@gmail.com"
-                class="contact-btn contact-btn-light">
-                M'envoyer un email →
-            </a>
+                    <!-- Télécharger : enregistre le PDF sous le nom indiqué -->
+                    <a href="assets/CV_Stage%20PFE_Bouafou.pdf"
+                       download="CV-Marie-Bouafou.pdf"
+                       class="btn btn-outline">
+                        Télécharger mon CV
+                    </a>
 
-    
-            <a href="https://www.linkedin.com/in/marie-bouafou"
-               target="_blank" class="contact-btn">
-                LinkedIn
-            </a>
+                </div>
 
-            <a href="https://github.com/MarieBouafou"
-               target="_blank" class="contact-btn">
-                GitHub
-            </a>
+            </div>
 
-        </div>
+            <!-- Colonne de droite : carrousel de photos (script.js, partie 3) -->
+            <div class="cv-carousel" aria-label="Photos de mon parcours">
 
-    </div>
+                <!-- Fenêtre : ne montre qu'une photo à la fois -->
+                <div class="carousel-viewport">
 
-</section>
+                    <!-- Piste : toutes les photos, qui glissent -->
+                    <div class="carousel-track">
+
+                        <figure class="carousel-slide">
+                            <img src="assets/Image1.jpeg" alt="Marie en stage chez Moov Africa CI">
+                            <figcaption>Stage chez Moov Africa CI · Abidjan</figcaption>
+                        </figure>
+
+                        <figure class="carousel-slide">
+                            <img src="assets/Image2.jpeg" alt="Marie lors d'un concours">
+                            <!-- À REMPLACER : nom du concours et année -->
+                            <figcaption>Challenge Innovatech - Elles bougent . Paris</figcaption>
+                        </figure>
+
+                        <!-- Pour ajouter une photo : copie un bloc <figure> ci-dessus -->
+
+                    </div>
+
+                    <!-- Flèches de navigation -->
+                    <button class="carousel-btn carousel-prev" aria-label="Photo précédente">‹</button>
+                    <button class="carousel-btn carousel-next" aria-label="Photo suivante">›</button>
+
+                </div>
+
+                <!-- Points de navigation (créés automatiquement par script.js) -->
+                <div class="carousel-dots"></div>
+
+            </div>
+
+        </section>
 
 
-</main>
+        <!-- ============================================================
+             7. CONTACTS : email, LinkedIn, GitHub
+        ============================================================ -->
+        <section id="contacts" class="contact-section">
 
-<footer>
-    <p>© 2026 Marie Bouafou</p>
-</footer>
+            <div class="contact-content">
+
+                <p class="contact-subtitle">RESTONS EN CONTACT</p>
+
+                <h2>Travaillons ensemble !</h2>
+
+                <p>
+                    Vous avez une opportunité de stage, un projet
+                    ou souhaitez simplement échanger ?
+                    N'hésitez pas à me contacter.
+                </p>
+
+                <div class="contact-buttons">
+
+                    <!-- Email : ouvre la messagerie -->
+                    <a href="mailto:bouafoumarie@gmail.com"
+                       class="contact-btn contact-btn-light">
+                        M'envoyer un email →
+                    </a>
+
+                    <!-- LinkedIn -->
+                    <a href="https://www.linkedin.com/in/marie-bouafou"
+                       target="_blank" rel="noopener noreferrer" class="contact-btn">
+                        LinkedIn
+                    </a>
+
+                    <!-- GitHub -->
+                    <a href="https://github.com/MarieBouafou"
+                       target="_blank" rel="noopener noreferrer" class="contact-btn">
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ============================================================
+         8. PIED DE PAGE
+    ============================================================ -->
+    <footer>
+        <p>© 2026 Marie Bouafou</p>
+    </footer>
+
 
 </body>
 </html>

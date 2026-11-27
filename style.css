@@ -1,20 +1,48 @@
-/* =========================
-   PALETTE DE COULEURS
-========================= */
+/* ============================================================
+   PORTFOLIO - MARIE BOUAFOU  |  style.css
+
+   SOMMAIRE
+     1.  Palette de couleurs (variables)
+     2.  Page (styles de base)
+     3.  Composants réutilisables
+           3.1  Boutons
+           3.2  Étiquettes (tags)
+           3.3  Titres de section
+     4.  En-tête et navigation
+     5.  Accueil (hero)
+     6.  Compétences
+     7.  Projets
+           7.1  Projet mis en avant (stage)
+           7.2  Cartes de projets personnels
+     8.  Formation et certifications
+           8.1  Certificationns
+     9.  CV et photos
+           9.1  Texte et boutons du CV
+           9.2  Carrousel de photos
+     10. Contact
+     11. Pied de page (footer)
+     12. Responsive (tablette et mobile)
+============================================================ */
+
+
+/* ============================================================
+   1. PALETTE DE COULEURS
+   Pour changer une couleur partout : modifie-la ici.
+============================================================ */
 
 :root {
-    --navy: #101A2E;
-    --blue: #2563EB;
-    --light-blue: #60A5FA;
-    --background: #F8F8F5;
+    --navy: #101A2E;          /* bleu marine : fonds sombres, titres */
+    --blue: #2563EB;          /* bleu principal : boutons, liens */
+    --light-blue: #60A5FA;    /* bleu clair : survols, détails */
+    --background: #F8F8F5;    /* fond crème de la page */
     --white: #FFFFFF;
     --text: #334155;
 }
 
 
-/* =========================
-   PAGE
-========================= */
+/* ============================================================
+   2. PAGE (styles de base)
+============================================================ */
 
 body {
     background-color: var(--background);
@@ -24,165 +52,12 @@ body {
 }
 
 
-/* =========================
-   HEADER ET NAVIGATION
-========================= */
+/* ============================================================
+   3. COMPOSANTS RÉUTILISABLES
+   Utilisés dans plusieurs sections de la page.
+============================================================ */
 
-.header {
-    width: 100%;
-    background-color: var(--background);
-    border-bottom: 1px solid #E5E5DF;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-}
-
-.navbar {
-    max-width: 1250px;
-    margin: auto;
-    padding: 18px 35px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 30px;
-}
-
-.logo {
-    font-size: 23px;
-    font-weight: bold;
-    color: var(--navy);
-    text-decoration: none;
-    white-space: nowrap;
-}
-
-.logo span {
-    color: var(--blue);
-}
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 28px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-
-.nav-links a {
-    color: #475569;
-    text-decoration: none;
-    font-size: 15px;
-    font-weight: 500;
-    transition: color 0.3s ease;
-}
-
-.nav-links a:hover,
-.nav-links a.active {
-    color: var(--blue);
-}
-
-
-/* =========================
-   ACCUEIL
-========================= */
-
-.hero-wrapper {
-    position: relative;
-    overflow: hidden;
-}
-
-/* Fond animé */
-#network {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 0;
-}
-
-.hero {
-    position: relative;
-    z-index: 1;               /* contenu au-dessus de l'animation */
-    box-sizing: border-box;
-    max-width: 1150px;
-    min-height: calc(100vh - 70px);
-    margin: 0 auto;
-    padding: 40px 35px;
-    display: grid;
-    grid-template-columns: 1.2fr 0.8fr;
-    align-items: center;
-    gap: 60px;
-}
-
-/* Texte */
-.hero-content {
-    max-width: 650px;
-}
-
-.welcome {
-    color: var(--blue);
-    font-weight: bold;
-    font-size: 16px;
-    margin-bottom: 20px;
-}
-
-.hero h1 {
-    font-family: 'Sora', Arial, sans-serif;
-    font-size: clamp(30px, 4vw, 52px);
-    line-height: 1.15;
-    color: var(--navy);
-    margin: 0 0 25px;
-}
-
-.hero h1 span {
-    color: var(--blue);
-}
-
-.hero .description {
-    font-size: 18px;
-    line-height: 1.7;
-    color: #475569;
-    max-width: 580px;
-    margin-bottom: 15px;
-}
-
-.stage {
-    font-size: 17px;
-    line-height: 1.8;
-    color: var(--blue);
-    font-weight: 500;
-    max-width: 580px;
-}
-
-/* Photo */
-.hero-image {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.hero-image img {
-    width: 100%;
-    max-width: 390px;
-    height: 480px;
-    object-fit: cover;
-    object-position: center 30%;
-    border-radius: 25px;
-    box-shadow: 0 15px 40px rgba(16, 26, 46, 0.12);
-}
-
-
-/* =========================
-   BOUTONS
-========================= */
-
-.hero-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin-top: 30px;
-}
+/* ---------- 3.1 Boutons ---------- */
 
 .btn {
     display: inline-block;
@@ -202,6 +77,7 @@ body {
     transform: translateY(-3px);
 }
 
+/* Variante : bouton à contour */
 .btn-outline {
     background-color: transparent;
     color: var(--blue);
@@ -211,10 +87,33 @@ body {
     color: var(--white);
 }
 
+/* Variante : bouton « Voir mes certificats » */
+.btn-certificats {
+    margin-top: 25px;
+}
 
-/* =========================
-   TITRES DES SECTIONS
-========================= */
+
+/* ---------- 3.2 Étiquettes (tags) ---------- */
+/* Utilisées dans les compétences, les projets et les certifications */
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-tags span {
+    background-color: #EFF6FF;
+    color: var(--blue);
+    padding: 8px 13px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* ---------- 3.3 Titres de section ---------- */
+/* Bloc « sous-titre + titre + description » en haut de chaque section */
 
 .section-heading {
     text-align: center;
@@ -242,10 +141,163 @@ body {
 }
 
 
-/* =========================
-   COMPÉTENCES
-========================= */
+/* ============================================================
+   4. EN-TÊTE ET NAVIGATION
+============================================================ */
 
+/* Barre fixe en haut de la page */
+.header {
+    width: 100%;
+    background-color: var(--background);
+    border-bottom: 1px solid #E5E5DF;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1250px;
+    margin: auto;
+    padding: 18px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Logo / nom */
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: var(--navy);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--blue);
+}
+
+/* Liens du menu */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: #475569;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--blue);
+}
+
+
+/* ============================================================
+   5. ACCUEIL (hero)
+============================================================ */
+
+/* Conteneur pleine largeur : sert de support au fond animé */
+.hero-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Fond animé (dessiné par script.js) */
+#network {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+/* Contenu centré, au-dessus de l'animation */
+.hero {
+    position: relative;
+    z-index: 1;
+    box-sizing: border-box;
+    max-width: 1150px;
+    min-height: calc(100vh - 70px);
+    margin: 0 auto;
+    padding: 40px 35px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 60px;
+}
+
+/* ----- Colonne de gauche : textes ----- */
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-family: 'Sora', Arial, sans-serif;
+    font-size: clamp(30px, 4vw, 52px);
+    line-height: 1.15;
+    color: var(--navy);
+    margin: 0 0 25px;
+}
+
+.hero .description {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #475569;
+    max-width: 580px;
+    margin-bottom: 15px;
+}
+
+.stage {
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--blue);
+    font-weight: 500;
+    max-width: 580px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+/* ----- Colonne de droite : photo ----- */
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 390px;
+    height: 480px;
+    object-fit: cover;
+    object-position: center 30%;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(16, 26, 46, 0.12);
+}
+
+
+/* ============================================================
+   6. COMPÉTENCES
+============================================================ */
+
+/* Section sur fond sombre */
 .skills {
     padding: 60px 4%;
     background-color: var(--navy);
@@ -255,7 +307,7 @@ body {
     color: #F8F9FB;
 }
 
-/* 3 cartes sur la 1re ligne, les 2 dernières centrées à la ligne */
+/* Grille : 3 cartes sur la 1re ligne, les 2 dernières centrées */
 .skills-container {
     display: flex;
     flex-wrap: wrap;
@@ -265,6 +317,7 @@ body {
     margin: auto;
 }
 
+/* Carte d'une compétence */
 .skill-card {
     box-sizing: border-box;
     width: calc((100% - 40px) / 3);
@@ -286,14 +339,13 @@ body {
     color: var(--white);
 }
 
-
-
-/* Sous-titre et libellé masqués */
+/* Sous-titre et libellé « Langages et outils » : masqués */
 .skill-category,
 .skill-label {
     display: none;
 }
 
+/* Liste à puces */
 .skill-card ul {
     margin: 18px 0;
     padding-left: 20px;
@@ -301,25 +353,12 @@ body {
     font-size: 15px;
     line-height: 1.6;
 }
+
 .skill-card li {
     margin-bottom: 6px;
 }
-/* Étiquettes */
-.skill-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
 
-.skill-tags span {
-    background-color: #EFF6FF;
-    color: var(--blue);
-    padding: 8px 13px;
-    border-radius: 6px;
-    font-size: 13px;
-    font-weight: 600;
-}
-
+/* Étiquettes adaptées au fond sombre de la carte */
 .skill-card .skill-tags span {
     background: rgba(37, 99, 235, 0.15);
     color: var(--light-blue);
@@ -328,15 +367,133 @@ body {
 }
 
 
-/* =========================
-   PROJETS PERSONNELS
-========================= */
+/* ============================================================
+   7. PROJETS
+============================================================ */
 
 .projects {
     padding: 90px 10%;
     background: var(--white);
 }
 
+/* ---------- 7.1 Projet mis en avant (grande carte sombre) ---------- */
+
+.project-featured {
+    box-sizing: border-box;
+    max-width: 1100px;
+    margin: 0 auto 25px;
+    padding: 35px;
+    background: var(--navy);
+    border: 1px solid rgba(96, 165, 250, 0.25);
+    border-radius: 18px;
+}
+
+/* Titre à gauche, badge à droite (passe en dessous sur petit écran) */
+.project-featured-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.project-featured h3 {
+    margin: 0;
+    font-family: 'Sora', Arial, sans-serif;
+    font-size: 26px;
+    color: var(--white);
+}
+
+.project-badge {
+    padding: 7px 14px;
+    border: 1px solid rgba(245, 158, 11, 0.5);
+    border-radius: 8px;
+    background: rgba(245, 158, 11, 0.08);
+    color: #F59E0B;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.project-meta {
+    margin: 10px 0 0;
+    color: var(--light-blue);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.project-featured-desc {
+    margin: 15px 0 25px;
+    color: #CBD5E1;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Galerie de 2captures */
+.project-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.project-gallery figure {
+    margin: 0;
+}
+
+.project-gallery img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: top left;
+    background: var(--white);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+.project-gallery figcaption {
+    margin-top: 8px;
+    color: #94A3B8;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* Points clés */
+.project-highlights {
+    margin: 0 0 22px;
+    padding-left: 20px;
+    color: #E2E8F0;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.project-highlights li {
+    margin-bottom: 6px;
+}
+
+/* Étiquettes adaptées au fond sombre */
+.project-featured .skill-tags {
+    margin-bottom: 28px;
+}
+
+.project-featured .skill-tags span {
+    background: rgba(37, 99, 235, 0.15);
+    color: var(--light-blue);
+    border: 1px solid rgba(96, 165, 250, 0.25);
+    padding: 7px 12px;
+}
+
+/* Bouton : reste visible au survol sur fond sombre */
+.project-featured .btn:hover {
+    background-color: var(--light-blue);
+    border-color: var(--light-blue);
+}
+
+
+/* ---------- 7.2 Cartes de projets personnels ---------- */
+
+/* Grille de 2 projets côte à côte */
 .projects-container {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -345,6 +502,7 @@ body {
     margin: auto;
 }
 
+/* Carte d'un projet */
 .project-card {
     background: var(--white);
     border: 1px solid #E2E8F0;
@@ -388,73 +546,440 @@ body {
 }
 
 
-/* =========================
-   CERTIFICATIONS
-========================= */
+/* ============================================================
+   8. FORMATION ET CERTIFICATIONS
+============================================================ */
 
 .certifications {
     padding: 90px 10%;
     background: #F1F5F9;
 }
 
-.certifications-container {
-    max-width: 900px;
-    margin: auto;
+/* Grille de 2 cadres : formation | certifications */
+.cadres-container {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
 }
 
-.certification-card {
-    display: flex;
-    gap: 20px;
-    align-items: flex-start;
-    background: var(--white);
-    padding: 25px;
-    border-radius: 12px;
-    border: 1px solid #E2E8F0;
-    transition: 0.3s;
+/* ----- Cadre (carte blanche) ----- */
+
+.cadre {
+    background: #fff;
+    border: 1px solid #e5e9f2;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    transition: transform .25s ease, box-shadow .25s ease;
 }
 
-.certification-card:hover {
+.cadre:hover {
     transform: translateY(-4px);
-    border-color: var(--light-blue);
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.1);
 }
 
-.certification-icon {
+.cadre h3 {
+    color: #101A2E;
+    font-size: 21px;
+    margin: 0 0 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #eef1f7;
+}
+
+.cadre h4 {
+    color: #101A2E;
+    font-size: 16px;
+    margin: 0 0 4px;
+}
+
+.cadre p {
+    color: #64748B;
+    font-size: 14px;
+    margin: 0 0 20px;
+}
+
+/* ----- Frise chronologique (formation académique) ----- */
+
+.timeline {
+    position: relative;
+    padding-left: 1.75rem;
+    border-left: 2px solid #dbe4ff;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 1.75rem;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+/* Point sur la ligne */
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: calc(-1.75rem - 7px);
+    top: 4px;
+    width: 12px;
+    height: 12px;
+    background: #2563eb;
+    border: 3px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px #2563eb;
+}
+
+/* Petite pastille (ex : « Dernière année ») */
+.timeline-badge {
+    display: inline-block;
+    margin-bottom: .4rem;
+    padding: .2rem .7rem;
+    font-size: .75rem;
+    font-weight: 600;
+    color: #2563eb;
+    background: #eef3ff;
+    border-radius: 999px;
+}
+
+.timeline-item h4 {
+    margin: 0 0 .2rem;
+}
+
+.timeline-item p {
+    margin: 0;
+    font-weight: 500;
+    color: #64748b;
+}
+
+
+/* =====================================
+   PAGE CERTIFICATIONS
+===================================== */
+
+.certificats-hero {
+    background: #101A2E;
+    text-align: center;
+    padding: 85px 10%;
+}
+
+.certificats-hero h1 {
+    font-family: 'Sora', Arial, sans-serif;
+    color: #FFFFFF;
+    font-size: clamp(30px, 4vw, 42px);
+    margin: 15px 0;
+}
+
+.certificats-hero h1 span {
+    color: #60A5FA;
+}
+
+.certificats-hero > p:last-child {
+    max-width: 700px;
+    margin: auto;
+    color: #CBD5E1;
+    line-height: 1.8;
+}
+
+/* SECTIONS */
+
+.certificats-section,
+.formations-section {
+    padding: 75px 10%;
+}
+
+.certificats-section {
+    background: #FFFFFF;
+}
+
+.formations-section {
+    background: #F1F5F9;
+}
+
+.certificats-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.certificats-heading h2 {
+    color: #101A2E;
+    font-family: 'Sora', Arial, sans-serif;
     font-size: 30px;
 }
 
-.certification-info h3 {
-    color: var(--navy);
-    font-size: 18px;
-    margin-bottom: 8px;
+.certificats-heading p {
+    color: #64748B;
+    line-height: 1.7;
 }
 
-.certification-info p {
-    color: var(--blue);
-    font-size: 13px;
-    margin-bottom: 10px;
+/* BARRE DE NAVIGATION DE LA PAGE */
+
+.certificats-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 18px 10%;
+    background: #F8F8F5;
+    border-bottom: 1px solid #E5E5DF;
 }
 
-.certification-info span {
-    display: block;
+.certificats-navbar .nav-logo {
+    color: #101A2E;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.certificats-navbar .nav-logo span {
+    color: #2563EB;
+}
+
+.certificats-navbar nav {
+    display: flex;
+    gap: 28px;
+}
+
+.certificats-navbar nav a {
+    color: #475569;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.certificats-navbar nav a:hover,
+.certificats-navbar nav a.active {
+    color: #2563EB;
+}
+
+/* CARTES */
+
+.liste-certificats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Même cadre pour les certifications obtenues et en cours */
+.certificat-card,
+.formation-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 15px;
+    padding: 30px;
+    box-sizing: border-box;
+    box-shadow: 0 6px 18px rgba(16, 26, 46, 0.05);
+    transition: 0.3s ease;
+}
+
+.certificat-card:hover,
+.formation-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(16, 26, 46, 0.1);
+}
+
+/* Une seule certification obtenue : carte centrée */
+.certificat-card:only-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 100%;
+    max-width: 700px;
+}
+
+.certificat-card h3,
+.formation-card h3 {
+    color: #101A2E;
+    font-family: 'Sora', Arial, sans-serif;
+    font-size: 20px;
+    margin: 22px 0 12px;
+}
+
+.organisme {
+    color: #2563EB;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.resume {
     color: #64748B;
     font-size: 14px;
-    margin-bottom: 15px;
+    line-height: 1.8;
+    margin: 18px 0;
 }
 
-.certification-info a {
-    color: var(--blue);
-    text-decoration: none;
-    font-weight: bold;
+/* Lien en bas de carte, présenté comme un bouton */
+.certif-link {
+    display: inline-block;
+    margin-top: auto;
+    padding: 11px 20px;
+    border: 1px solid #2563EB;
+    border-radius: 9px;
+    color: #2563EB;
     font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.certif-link:hover {
+    background: #2563EB;
+    color: #FFFFFF;
+}
+
+/* STATUTS */
+
+.certif-status {
+    display: inline-block;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.certif-status.obtained {
+    background: #DCFCE7;
+    color: #15803D;
+}
+
+.certif-status.progress {
+    background: #DBEAFE;
+    color: #1D4ED8;
+}
+
+/* APERÇU PDF */
+
+.apercu {
+    width: 100%;
+    height: 480px;
+    margin-bottom: 20px;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #F8FAFC;
+}
+
+.apercu iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* ETIQUETTES */
+
+.certificat-card .skill-tags {
+    margin-top: 20px;
+}
+
+/* FORMATIONS EN COURS */
+
+.formation-card .skill-tags {
+    margin-bottom: 5px;
+}
+
+/* RETOUR PORTFOLIO */
+
+.retour-portfolio {
+    text-align: center;
+    padding: 50px 20px 70px;
+    background: #FFFFFF;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .liste-certificats {
+        grid-template-columns: 1fr;
+        max-width: 600px;
+    }
+
+    .certificats-hero,
+    .certificats-section,
+    .formations-section {
+        padding: 60px 7%;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .certificat-card,
+    .formation-card {
+        padding: 22px;
+    }
+
+    .apercu {
+        height: 260px;
+    }
+
+    .certificats-heading h2 {
+        font-size: 25px;
+    }
 }
 
 
-/* =========================
-   CV
-========================= */
+/* =====================================
+   CADRE ET PAGE PROJETS
+===================================== */
+
+/* Accueil : cadre unique des projets */
+.cadre-projets {
+    box-sizing: border-box;
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+.cadre-projets .skill-tags {
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+/* Page projets : espace entre les étiquettes et le lien */
+.page-projets .formation-card .skill-tags {
+    margin-bottom: 20px;
+}
+
+/* Une seule carte dans une liste : carte centrée */
+.page-projets .formation-card:only-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 100%;
+    max-width: 700px;
+}
+
+.projet-captures {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 10px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.projet-captures img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+}
+
+/* ============================================================
+   9. CV ET PHOTOS
+============================================================ */
+
+/* ---------- 9.1 Texte et boutons du CV ---------- */
 
 .cv-section {
     padding: 80px 10%;
@@ -487,25 +1012,116 @@ body {
     margin-top: 25px;
 }
 
-.cv-icon {
-    width: 180px;
-    height: 180px;
-    background: #EFF6FF;
-    border-radius: 50%;
+
+/* ---------- 9.2 Carrousel de photos (petit cadre à côté du texte) ---------- */
+
+/* Petit cadre : 340px de large, peut se réduire si la place manque */
+.cv-carousel {
+    flex: 0 1 340px;
+    min-width: 0;
+}
+
+/* Fenêtre : cache les photos qui ne sont pas affichées */
+.carousel-viewport {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(16, 26, 46, 0.12);
+}
+
+/* Piste : toutes les photos côte à côte, qui glissent */
+.carousel-track {
     display: flex;
-    align-items: center;
+    transition: transform 0.6s ease;
+}
+
+.carousel-slide {
+    position: relative;      /* pour placer la légende sur la photo */
+    flex: 0 0 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+.carousel-slide img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center 25%;   /* garde le visage visible */
+}
+
+/* Légende affichée en bas de la photo */
+.carousel-slide figcaption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 30px 16px 14px;
+    background: linear-gradient(to top, rgba(16, 26, 46, 0.85), transparent);
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Flèches (visibles au survol) */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(16, 26, 46, 0.65);
+    color: var(--white);
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.carousel-prev { left: 10px; }
+.carousel-next { right: 10px; }
+
+.cv-carousel:hover .carousel-btn,
+.carousel-btn:focus-visible {
+    opacity: 1;
+}
+
+.carousel-btn:hover {
+    background: var(--blue);
+}
+
+/* Points de navigation */
+.carousel-dots {
+    display: flex;
     justify-content: center;
-    flex-shrink: 0;
+    gap: 8px;
+    margin-top: 14px;
 }
 
-.cv-icon span {
-    font-size: 75px;
+.carousel-dot {
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #CBD5E1;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.carousel-dot.active {
+    background: var(--blue);
+    transform: scale(1.3);
 }
 
 
-/* =========================
-   CONTACT
-========================= */
+/* ============================================================
+   10. CONTACT
+============================================================ */
 
 .contact-section {
     padding: 90px 10% 50px;
@@ -549,6 +1165,7 @@ body {
     margin-bottom: 30px;
 }
 
+/* Rangée de boutons : email | LinkedIn | GitHub */
 .contact-buttons {
     display: flex;
     justify-content: center;
@@ -572,7 +1189,7 @@ body {
     transform: translateY(-3px);
 }
 
-/* Bouton email : blanc plein */
+/* Variante : bouton email en blanc plein */
 .contact-btn-light {
     background: var(--white);
     color: var(--navy);
@@ -584,9 +1201,9 @@ body {
 }
 
 
-/* =========================
-   FOOTER
-========================= */
+/* ============================================================
+   11. PIED DE PAGE (footer)
+============================================================ */
 
 footer {
     background: var(--navy);
@@ -601,19 +1218,26 @@ footer p {
 }
 
 
-/* =========================
-   RESPONSIVE
-========================= */
+/* ============================================================
+   12. RESPONSIVE
+   Les media queries restent à la fin du fichier pour
+   pouvoir écraser les styles de base. Ordre : du plus large
+   au plus étroit.
+============================================================ */
 
-/* Tablette : 2 cartes de compétences par ligne */
+/* ----- Tablette (jusqu'à 1000px) : 2 cartes de compétences par ligne ----- */
 @media (max-width: 1000px) {
+
     .skill-card {
         width: calc((100% - 20px) / 2);
     }
 }
 
-/* Navigation et accueil */
+
+/* ----- Petit écran (jusqu'à 850px) : navigation et accueil ----- */
 @media (max-width: 850px) {
+
+    /* Navigation : logo au-dessus, menu sur plusieurs lignes */
     .navbar {
         flex-direction: column;
         gap: 18px;
@@ -630,6 +1254,7 @@ footer p {
         font-size: 13px;
     }
 
+    /* Accueil : une seule colonne, tout centré */
     .hero {
         grid-template-columns: 1fr;
         text-align: center;
@@ -653,13 +1278,34 @@ footer p {
     }
 }
 
-/* Projets, certifications, CV et contact */
+
+/* ----- Mobile large (jusqu'à 750px) : projets, certifications, CV, contact ----- */
 @media (max-width: 750px) {
+
+    /* Une seule colonne */
     .projects-container,
-    .certifications-container {
+    .cadres-container {
         grid-template-columns: 1fr;
     }
 
+    /* Marges réduites */
+    .projects,
+    .certifications,
+    .cv-section,
+    .contact-section {
+        padding: 60px 7%;
+    }
+
+    /* Projet mis en avant : carte plus compacte, galerie sur une colonne */
+    .project-featured {
+        padding: 25px;
+    }
+
+    .project-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    /* CV : texte au-dessus du carrousel, centré */
     .cv-section {
         flex-direction: column;
         text-align: center;
@@ -669,16 +1315,18 @@ footer p {
         justify-content: center;
     }
 
-    .projects,
-    .certifications,
-    .cv-section,
-    .contact-section {
-        padding: 60px 7%;
+    .cv-carousel {
+        flex: 0 1 auto;
+        width: 100%;
+        max-width: 340px;
+        margin: 0 auto;
     }
 }
 
-/* Mobile : 1 carte de compétences par ligne */
+
+/* ----- Mobile (jusqu'à 700px) : 1 carte de compétences par ligne ----- */
 @media (max-width: 700px) {
+
     .skills {
         padding: 50px 6%;
     }
@@ -691,52 +1339,12 @@ footer p {
         font-size: 30px;
     }
 }
-/* CADRES FORMATION ET CERTIFICATIONS */
 
-.certifications {
-    padding: 90px 10%;
-    background: #F1F5F9;
-}
 
-.cadres-container {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
-    max-width: 1100px;
-    margin: auto;
-}
+/* ----- Écrans tactiles : flèches du carrousel toujours visibles ----- */
+@media (hover: none) {
 
-.cadre {
-    background: #FFFFFF;
-    border: 1px solid #E2E8F0;
-    border-radius: 12px;
-    padding: 30px;
-}
-
-.cadre h3 {
-    color: #101A2E;
-    font-size: 21px;
-    margin: 0 0 20px;
-}
-
-.cadre h4 {
-    color: #101A2E;
-    font-size: 16px;
-    margin: 0 0 4px;
-}
-
-.cadre p {
-    color: #64748B;
-    font-size: 14px;
-    margin: 0 0 20px;
-}
-
-.btn-certificats {
-    margin-top: 25px;
-}
-
-@media (max-width: 750px) {
-    .cadres-container {
-        grid-template-columns: 1fr;
+    .carousel-btn {
+        opacity: 1;
     }
 }

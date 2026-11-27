@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projets personnels et scolaires de Marie Bouafou, étudiante ingénieure en Data &amp; IA.">
+
+    <title>Marie Bouafou | Projets</title>
+
+    <!-- Polices Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Feuille de style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-projets">
+
+<header class="certificats-navbar">
+    <a href="index.html" class="nav-logo">Marie Bouafou<span>.</span></a>
+
+    <nav>
+        <a href="index.html">Portfolio</a>
+        <a href="projets.html" class="active" aria-current="page">Projets</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- PROJETS RÉALISÉS -->
+    <section class="certificats-section">
+        <div class="certificats-heading">
+            <h2>Projets réalisés</h2>
+            <p>Mes projets personnels et scolaires terminés.</p>
+        </div>
+
+        <div class="liste-certificats">
+
+            <!-- Pour ajouter un projet : copie un bloc <article> -->
+            <article class="formation-card">
+                <span class="certif-status obtained">Terminé</span>
+
+                <h3>Projet scolaire Oceens</h3>
+
+                <p class="organisme">Projet scolaire</p>
+
+                <p class="resume">
+                   Plateforme web de création et de gestion d'enquêtes 
+                   d'évaluation des formations de l'EPF, avec export, visualisation et synthèse des réponses 
+                   avec l'aide d'un LLM.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Python</span>
+                    <span>SQLModel</span>
+                    <span>SQLAlchemy</span>
+                    <span>Matplotlib</span>
+                </div>
+
+                <!-- À REMPLACER : lien du dépôt GitHub de ce projet -->
+                <a href="https://github.com/EPF-MDE/OceENS" target="_blank"
+                   rel="noopener noreferrer" class="certif-link">
+                    Voir sur GitHub →
+                </a>
+            </article>
+
+            <article class="formation-card">
+                <span class="certif-status obtained">Terminé</span>
+
+                <h3>TravelJet – Interface de recherche de vols</h3>
+
+                <p class="organisme">Projet scolaire</p>
+
+                <p class="resume">
+                    Conception sous Excel d'une page d'accueil pour TravelJet,
+                    un service de voyage aérien : en-tête avec accès au service
+                    client et au compte, et module de recherche de vols par
+                    ville de départ et de destination.
+                </p>
+
+                <div class="projet-captures">
+                    <a href="assets/traveljet-1.png" target="_blank">
+                        <img src="assets/traveljet-1.png" alt="Page d'accueil de TravelJet sous Excel">
+                    </a>
+                    <a href="assets/traveljet-2.png" target="_blank">
+                        <img src="assets/traveljet-2.png" alt="Recherche de vols TravelJet sous Excel">
+                    </a>
+                </div>
+
+                <div class="skill-tags">
+                    <span>Excel</span>
+                    <span>VBA</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- PROJETS EN COURS -->
+    <section class="formations-section">
+        <div class="certificats-heading">
+            <h2>Projets en cours</h2>
+            <p>Les projets sur lesquels je travaille actuellement.</p>
+        </div>
+
+        <div class="liste-certificats">
+
+            <!-- Projet APEX -->
+            <article class="formation-card">
+                <span class="certif-status progress">En cours</span>
+
+                <h3>APEX – Adaptation d'un jeu VR à l'activité physique</h3>
+
+                <p class="organisme">Projet de recherche · Santé et Intelligence Artificielle</p>
+
+                <p class="resume">
+                    Projet visant à analyser les données issues d'un jeu de réalité
+                    virtuelle adapté à l'activité physique de patients en hématologie.
+                    L'objectif est d'étudier les réponses physiologiques et les
+                    comportements moteurs des participants afin de contribuer
+                    à l'adaptation de l'intensité du jeu grâce au Deep Reinforcement
+                    Learning.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Python</span>
+                    <span>Pandas</span>
+                    <span>NumPy</span>
+                    <span>Data Analysis</span>
+                    <span>Deep Learning</span>
+                    <span>Reinforcement Learning</span>
+                </div>
+            </article>
+
+            <!-- Projet Détection de spam -->
+            <article class="formation-card">
+                <span class="certif-status progress">En cours</span>
+
+                <h3>Détection de spam par e-mail</h3>
+
+                <p class="organisme">Projet personnel · Machine Learning</p>
+
+                <p class="resume">
+                    Développement d'un modèle de Deep Learning destiné à classifier
+                    automatiquement les e-mails comme légitimes ou indésirables.
+                    Le projet repose sur le traitement de données textuelles et
+                    l'utilisation d'un réseau de neurones LSTM afin d'identifier
+                    les caractéristiques associées aux messages indésirables.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Python</span>
+                    <span>Pandas</span>
+                    <span>TensorFlow</span>
+                    <span>Keras</span>
+                    <span>NLP</span>
+                    <span>LSTM</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Marie Bouafou</p>
+</footer>
+
+</body>
+</html>
